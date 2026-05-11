@@ -1,0 +1,1 @@
+Add your project license here if your supervisor/lab wants the repo to be public. If the dataset is restricted, keep only code public and do not upload images, masks, trained weights, or logs.

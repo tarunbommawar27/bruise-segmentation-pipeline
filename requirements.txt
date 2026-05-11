@@ -1,0 +1,9 @@
+numpy
+pandas
+opencv-python
+tqdm
+torch
+transformers
+ultralytics
+albumentations
+python-dotenv

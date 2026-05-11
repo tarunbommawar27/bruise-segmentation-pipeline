@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Local configuration
+.env
+
+# Data, logs, and generated outputs
+data/
+data_runtime/
+logs/
+trained_weights/
+pretrained_weights/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Large/generated archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
