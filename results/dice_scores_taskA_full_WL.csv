@@ -1,0 +1,5 @@
+task_key,task,wavelength,labeler,model,full,n_test,threshold,temperature,mean_dice
+yolo26n_taskA_N_paul_full,taskA,N,paul,yolo26n,True,305,0.1,1.88408887386322,0.2919289004243993
+yolo26s_taskA_N_paul_full,taskA,N,paul,yolo26s,True,305,0.1,1.8832001686096191,0.3022079109771107
+yolo26l_taskA_N_paul_full,taskA,N,paul,yolo26l,True,305,0.1,1.8836257457733157,0.2950469844683331
+segformer_taskA_N_paul_full,taskA,N,paul,segformer,True,305,0.4,1.8454957008361816,0.5585901298376794

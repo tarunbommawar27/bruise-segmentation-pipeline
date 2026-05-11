@@ -1,0 +1,17 @@
+task_key,task,wavelength,labeler,model,full,n_test,threshold,temperature,mean_dice
+yolo26n_taskB_475_paul,taskB,475,paul,yolo26n,False,17,0.1,1.873885154724121,0.270215716790218
+yolo26s_taskB_475_paul,taskB,475,paul,yolo26s,False,17,0.1,1.8795063495635984,0.4731061233506684
+yolo26l_taskB_475_paul,taskB,475,paul,yolo26l,False,17,0.1,1.8684757947921755,0.3756077208866388
+segformer_taskB_475_paul,taskB,475,paul,segformer,False,17,0.9,1.70198392868042,0.3983741258306801
+yolo26n_taskB_475_sarah,taskB,475,sarah,yolo26n,False,17,0.1,1.8855825662612915,0.3068510404985456
+yolo26s_taskB_475_sarah,taskB,475,sarah,yolo26s,False,17,0.1,1.8846566677093504,0.373046963732953
+yolo26l_taskB_475_sarah,taskB,475,sarah,yolo26l,False,17,0.1,1.8835487365722656,0.1791002890929177
+segformer_taskB_475_sarah,taskB,475,sarah,segformer,False,17,0.9,1.721399188041687,0.3660212085000303
+yolo26n_taskB_475_gbarimah,taskB,475,gbarimah,yolo26n,False,17,0.1,1.87924063205719,0.3728592651859079
+yolo26s_taskB_475_gbarimah,taskB,475,gbarimah,yolo26s,False,17,0.1,1.8813284635543823,0.3456006902849102
+yolo26l_taskB_475_gbarimah,taskB,475,gbarimah,yolo26l,False,17,0.1,1.881816864013672,0.2951014728404429
+segformer_taskB_475_gbarimah,taskB,475,gbarimah,segformer,False,17,0.9,1.609555721282959,0.4770897103257789
+yolo26n_taskB_475_majority,taskB,475,majority,yolo26n,False,17,0.1,1.881447076797485,0.2835474599909768
+yolo26s_taskB_475_majority,taskB,475,majority,yolo26s,False,17,0.1,1.8805891275405884,0.2082385426998358
+yolo26l_taskB_475_majority,taskB,475,majority,yolo26l,False,17,0.1,1.878567814826965,0.1585005283012597
+segformer_taskB_475_majority,taskB,475,majority,segformer,False,17,0.9,1.7754379510879517,0.3818555777750731

@@ -1,0 +1,17 @@
+{
+  "best_labeler": "paul",
+  "best_labeler_dice": 0.5060346516148294,
+  "best_model_on_intersection": "yolo26n",
+  "labeler_mean_dice": {
+    "paul": 0.5060346516148294,
+    "gbarimah": 0.4209157807038171,
+    "sarah": 0.39721350664247657,
+    "majority": 0.35870401544878977
+  },
+  "model_mean_dice": {
+    "yolo26n": 0.43610153976546706,
+    "segformer": 0.4238597052974167,
+    "yolo26s": 0.4225474718441649,
+    "yolo26l": 0.4003592375028642
+  }
+}

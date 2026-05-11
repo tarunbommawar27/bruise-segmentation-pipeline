@@ -1,0 +1,2 @@
+task_key,task,wavelength,labeler,model,full,n_test,threshold,temperature,mean_dice
+yolo26n_taskC_all_paul,taskC,all,paul,yolo26n,False,222,0.1,1.8818845748901367,0.38127837362200745

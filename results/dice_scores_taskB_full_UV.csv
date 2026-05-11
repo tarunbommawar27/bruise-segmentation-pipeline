@@ -1,0 +1,2 @@
+task_key,task,wavelength,labeler,model,full,n_test,threshold,temperature,mean_dice
+segformer_taskB_UV_paul_full,taskB,UV,paul,segformer,True,120,0.5,1.603310465812683,0.6504619701593732

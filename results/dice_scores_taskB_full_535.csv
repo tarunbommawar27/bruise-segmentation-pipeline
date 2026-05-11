@@ -1,0 +1,2 @@
+task_key,task,wavelength,labeler,model,full,n_test,threshold,temperature,mean_dice
+segformer_taskB_535_paul_full,taskB,535,paul,segformer,True,91,0.3,1.530022382736206,0.6818714782548674
